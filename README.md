@@ -41,7 +41,7 @@ The app includes real-time parameter tuning, visual diagnostics, and quantitativ
 
 #Clone repository
 ```bash
-git clone https://github.com/Mallahat555/Image_Analysis_Edge_Deteciont_app.git
+git clone https://github.com/Mallahat555/Image_Analysis_Edge_Detection_app
 cd edge_detection_app
 
 Install dependencies
@@ -57,25 +57,32 @@ https://huggingface.co/spaces/<YOUR_USERNAME>/<YOUR_SPACE_NAME>
 ## 📸 Screenshots
 
 ### When the app starts
-![Start](screenshots/Start.png)
 
-### Choose input image (3 built-in or upload your own)
-![Input selection](screenshots/Side_contor_choose_image.png)
+![Start](./screenshots/Start.png)
 
-### Choose edge detection method: Canny / Sobel / Laplacian
-![Edge detection selection](screenshots/Side_controls_edge_detection.png)
+### Choose input image
+
+![Input selection](./screenshots/Side_contor_choose_image.png)
+
+### Edge detection method
+
+![Edge detection](./screenshots/Side_controls_edge_detection.png)
 
 ### Gaussian blur and thresholds
-![Threshold controls](screenshots/Sidecontrol_tresholds.png)
 
-### Processing view (Original vs Grayscale vs Edges vs Overlay)
-![Processing view](screenshots/original_image_vs_processed_Canny.png)
+![Threshold controls](./screenshots/Sidecontrol_tresholds.png)
 
-### Diagnostic views (histograms, heatmap, edge mask)
-![Diagnostics](screenshots/histograms.png)
+### Processing view
 
-### Metrics + interpretation
-![Metrics](screenshots/metrics.png)
+![Processing](./screenshots/original_image_vs_processed_Canny.png)
+
+### Diagnostics
+
+![Diagnostics](./screenshots/histograms.png)
+
+### Metrics
+
+![Metrics](./screenshots/metrics.png)
 
 
 5. Known limitations
